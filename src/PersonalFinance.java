@@ -1,4 +1,4 @@
-import Java.util.ArrayList;
+import java.util.ArrayList;
 
 public class PersonalFinance {
     //We are going to represent our expenses in a list containing integers.
@@ -21,7 +21,7 @@ public class PersonalFinance {
     //640.8333
 
     public static void main(String[] args) {
-        ArrayList<Int> nums = new ArrayList<>(500, 1000, 1250, 175, 800, 120);
+        ArrayList<Integer> nums = new ArrayList<>(500, 1000, 1250, 175, 800, 120);
         System.out.println(nums);
     }
 
