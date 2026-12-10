@@ -1,6 +1,5 @@
 import java.util.*;
 
-
 public class DataStructuresDolgozat {
 
     public static void main(String[] args) {
